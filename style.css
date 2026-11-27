@@ -1,0 +1,26 @@
+:root { --accent: blue; }
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin: 0; background: #f5f5f5; color: #222; }
+main { max-width: 640px; margin: 0 auto; padding: 16px; }
+h1 { color: var(--accent); }
+label { display: block; margin-top: 12px; font-weight: bold; }
+input, select { width: 100%; padding: 8px; margin-top: 4px; border: 1px solid #999; border-radius: 4px; font-size: 1rem; }
+input:focus, select:focus { outline: 2px solid var(--accent); }
+.invalid { border: 2px solid red; }
+.hint { color: #555; font-size: 0.9rem; margin: 4px 0 0; }
+#errors { color: red; padding-left: 20px; }
+#message { color: red; }
+button { margin-top: 16px; padding: 10px 18px; background: var(--accent); color: #fff; border: 0; border-radius: 4px; font-size: 1rem; cursor: pointer; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.controls button { margin-top: 0; }
+.controls label { margin-top: 0; }
+.controls select { width: auto; margin-top: 0; }
+.table-wrap { overflow-x: auto; margin-top: 16px; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { padding: 8px 10px; border-bottom: 1px solid #ddd; text-align: left; }
+th { background: var(--accent); color: #fff; }
+@media (max-width: 480px) {
+  main { padding: 10px; }
+  th, td { padding: 6px; font-size: 0.85rem; }
+  .controls select { flex: 1; }
+}
